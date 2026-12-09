@@ -2,11 +2,11 @@
 
 :root {
     --cor-de-fundo: #1E1E1E;
-    --verde: #6FFF57;
+    --verde: #0400ff;
     --branco: #FFFFFF;
     --botao-ativo: #3A375E;
     --botao-inativo: rgba(58, 55, 94, 0.5);
-    --texto-fundo: rgba(58, 55, 94, 0.3);
+    --texto-fundo: rgba(248, 38, 203, 0.3);
 }
 
 body {
@@ -94,6 +94,7 @@ body {
     font-size: 20px;
     text-align: center;
 }
+
 
 @media screen and (min-width: 768px) {
     .botoes {
