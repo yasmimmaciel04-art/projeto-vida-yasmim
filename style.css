@@ -2,9 +2,9 @@
 
 :root {
     --cor-de-fundo: #1E1E1E;
-    --verde: #0400ff;
+    --verde: #ecffb9;
     --branco: #FFFFFF;
-    --botao-ativo: #3A375E;
+    --botao-ativo: hsl(150, 74%, 70%);
     --botao-inativo: rgba(247, 245, 153, 0.5);
     --texto-fundo: rgba(60, 223, 223, 0.3);
 }
