@@ -5,8 +5,8 @@
     --verde: #ecffb9;
     --branco: #000000;
     --botao-ativo: hsl(0, 11%, 71%);
-    --botao-inativo: rgba(247, 245, 153, 0.5);
-    --texto-fundo: rgba(60, 223, 223, 0.3);
+    --botao-inativo: rgba(157, 243, 140, 0.5);
+    --texto-fundo: rgba(208, 240, 150, 0.3);
 }
 
 body {
